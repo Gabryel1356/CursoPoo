@@ -7,9 +7,9 @@ namespace Ejercicios5;
 public class SuperAlbunFotos: AlbunFotos
 {
 
-    public SuperAlbunFotos() 
+    public SuperAlbunFotos() :base(64)
     {
-        _numPaginas = 64;
+       
     }
 
 }
